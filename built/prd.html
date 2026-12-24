@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="en" data-theme="dark">
-<head><script async src="https://samsm.vercel.app/assets/gtm.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<head><script async src="https://samsm.vercel.app/assets/gtm.js?v=51"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DealerFinance: product requirements document | Sameer Mittimani</title><meta name="description" content="Problem, users, scope, rules and risks, in the format taught in class.">
-<meta name="author" content="Sameer Shreenivas Mittimani"><meta name="theme-color" content="#0a0a0f">
+<meta name="author" content="Sameer Shreenivas Mittimani"><meta name="theme-color" content="#1b1c21">
 <meta property="og:title" content="DealerFinance: product requirements document | Sameer Mittimani"><meta property="og:description" content="Problem, users, scope, rules and risks, in the format taught in class."><meta property="og:type" content="website">
 <script>try{var t=localStorage.getItem('sameer-portfolio-theme');document.documentElement.dataset.theme=(t==='light'||t==='dark')?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
-<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/fonts.css"><link rel="stylesheet" href="../assets/style.css"><link rel="stylesheet" href="../assets/site_extra.css"><script defer src="../assets/app.js"></script><link rel="canonical" href="https://samsm.vercel.app/finstack/built/prd.html">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"><link rel="stylesheet" href="../assets/fonts.css?v=51"><link rel="stylesheet" href="https://samsm.vercel.app/assets/soft.css?v=51"><link rel="stylesheet" href="../assets/style.css?v=50"><script defer src="../assets/app.js?v=50"></script><link rel="canonical" href="https://samsm.vercel.app/finstack/built/prd.html">
 <meta property="og:url" content="https://samsm.vercel.app/finstack/built/prd.html">
 <meta property="og:image" content="https://samsm.vercel.app/assets/images/finstack.jpg">
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-<script src="https://samsm.vercel.app/assets/frame.js?v=1" data-site="finstack"></script>
-<main id="main"><section class="case-hero wrap"><a class="back-link" href="index.html"><span aria-hidden="true">←</span> Built</a><div class="project-meta"><span>product / documents</span></div><h1>DealerFinance: product requirements document</h1><p class="case-deck">Problem, users, scope, rules and risks, in the format taught in class.</p></section><div class="wrap doc-wrap"><article class="doc">
+<script src="https://samsm.vercel.app/assets/frame.js?v=51" data-site="finstack"></script>
+<main id="main" class="doc-page"><section class="case-hero wrap"><a class="back-link" href="index.html"><span class="s-disc" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></span> Built</a><div class="project-meta"><span>product / documents</span></div><h1>DealerFinance: product requirements document</h1><p class="case-deck">Problem, users, scope, rules and risks, in the format taught in class.</p></section><div class="wrap doc-wrap"><article class="doc">
 <p><strong>Status:</strong> draft for review, written 18 Oct 2026 from the work done in the FinStack cohort (9 to 13 Oct 2026).
 <strong>Team 6:</strong> Sameer S Mittimani and Aditya Sharan.
 <strong>Format:</strong> the PRD template from Class 9, trimmed to the sections that apply.</p>
@@ -59,7 +59,7 @@
 </tbody>
 </table></div>
 <h2>4. Users</h2>
-<div class="tw"><table>
+<div class="tw tw-3"><table>
 <thead>
 <tr>
 <th>User</th>
@@ -118,7 +118,7 @@
 <p><strong>Before:</strong> enquiry in a CRM or notebook &gt; call lenders &gt; collect documents &gt; wait &gt; repeat if rejected.</p>
 <p><strong>After (as built):</strong> Enquiry with OTP &gt; DigiLocker &gt; Verification &gt; Customer_Inputs &gt; Routing-1 &gt; Routing-2 &gt; Settlement. A rejected case goes from Routing-2 back to Routing-1. <span class="tag tag-built">Built</span></p>
 <h2>8. Proposed solution: the six steps</h2>
-<div class="tw"><table>
+<div class="tw tw-3"><table>
 <thead>
 <tr>
 <th>Step</th>
@@ -166,7 +166,7 @@
 </table></div>
 <h2>9. Functional requirements</h2>
 <p>Priority: <strong>P1</strong> must work for the journey to complete; <strong>P2</strong> needed for launch; <strong>P3</strong> later.</p>
-<div class="tw"><table>
+<div class="tw tw-6 tw-id tw-wide"><table>
 <thead>
 <tr>
 <th>ID</th>
@@ -406,7 +406,7 @@
 </tbody>
 </table></div>
 <p><strong>Lender fit (illustrative thresholds, not the lenders' real policies) <span class="tag tag-assumption">Assumption</span></strong></p>
-<div class="tw"><table>
+<div class="tw tw-num"><table>
 <thead>
 <tr>
 <th></th>
@@ -463,7 +463,7 @@
 </table></div>
 <p>Credit health Bad is not a fit everywhere. Chola is assumed to follow Bajaj's rules.</p>
 <h2>12. Edge cases</h2>
-<div class="tw"><table>
+<div class="tw tw-3"><table>
 <thead>
 <tr>
 <th>Case</th>
@@ -540,7 +540,7 @@
 <p><strong>North star metric: completed journeys.</strong> A completed journey is a case that reaches the settlement step with a lender's decision recorded, counted per outlet per week. It captures what the cohort judges (a customer can finish with minimal typing) and what a dealer values (a decision at the counter).</p>
 <p><strong>Input metrics that move it:</strong> the share of started cases that finish consent, identity, verification, a lender send and a lender decision; minutes from consent to decision; fields typed per case. Targets are set after a pilot baseline, not before.</p>
 <p><strong>Supporting measures</strong></p>
-<div class="tw"><table>
+<div class="tw tw-3"><table>
 <thead>
 <tr>
 <th>Measure</th>
@@ -612,7 +612,7 @@
 <li>Regulation to check before launch: RBI digital lending guidelines and the DPDP Act. [Assumption: reading only, not legal advice]</li>
 </ul>
 <h2>21. Risks</h2>
-<div class="tw"><table>
+<div class="tw tw-4"><table>
 <thead>
 <tr>
 <th>Risk</th>
@@ -663,7 +663,7 @@
 <h2>22. Rollout and launch readiness</h2>
 <p>Rollout phases are in <code>../launch/production-launch-plan.md</code> (hypothetical, to refine with pilot data). Readiness checklist: defects 1 and 2 fixed; every outside call tested with an empty answer; real lender terms; consent record confirmed; a date variable or API for today's date; a dealer interview round.</p>
 <h2>23. Open questions and assumptions</h2>
-<div class="tw"><table>
+<div class="tw tw-3"><table>
 <thead>
 <tr>
 <th>Question</th>
