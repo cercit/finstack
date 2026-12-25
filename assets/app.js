@@ -10,17 +10,17 @@
   function initTheme() {
     // The colour of the browser's own bar follows the page, whoever changes the theme
     const meta = document.querySelector('meta[name="theme-color"]');
-    const paint = () => { if (meta) meta.content = root.dataset.theme === 'light' ? '#e7e5e1' : '#1b1c21'; };
+    const paint = () => { if (meta && root.dataset.look !== 'neon') meta.content = root.dataset.theme === 'light' ? '#e7e5e1' : '#1b1c21'; };
     new MutationObserver(paint).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-    if (known(saved())) root.dataset.theme = saved();
+    if (known(saved()) && root.dataset.look !== 'neon') root.dataset.theme = saved();
     paint();
 
     // No saved choice: keep following the device. A choice made in another tab counts here too
     window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (event) => {
-      if (!known(saved())) root.dataset.theme = event.matches ? 'light' : 'dark';
+      if (!known(saved()) && root.dataset.look !== 'neon') root.dataset.theme = event.matches ? 'light' : 'dark';
     });
     window.addEventListener('storage', (event) => {
-      if (event.key === KEY && known(event.newValue)) root.dataset.theme = event.newValue;
+      if (event.key === KEY && known(event.newValue) && root.dataset.look !== 'neon') root.dataset.theme = event.newValue;
     });
   }
 
